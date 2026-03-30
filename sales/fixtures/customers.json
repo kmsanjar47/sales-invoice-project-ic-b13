@@ -1,0 +1,77 @@
+[
+  {
+    "model": "sales.customer",
+    "pk": 1,
+    "fields": {
+      "name": "John Smith",
+      "email": "john.smith@example.com",
+      "phone": "555-0101",
+      "address": "123 Main Street",
+      "city": "New York",
+      "state": "NY",
+      "postal_code": "10001",
+      "created_at": "2024-01-15T10:00:00Z",
+      "updated_at": "2024-01-15T10:00:00Z"
+    }
+  },
+  {
+    "model": "sales.customer",
+    "pk": 2,
+    "fields": {
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@example.com",
+      "phone": "555-0102",
+      "address": "456 Oak Avenue",
+      "city": "Los Angeles",
+      "state": "CA",
+      "postal_code": "90001",
+      "created_at": "2024-01-16T11:00:00Z",
+      "updated_at": "2024-01-16T11:00:00Z"
+    }
+  },
+  {
+    "model": "sales.customer",
+    "pk": 3,
+    "fields": {
+      "name": "Michael Chen",
+      "email": "michael.chen@example.com",
+      "phone": "555-0103",
+      "address": "789 Pine Road",
+      "city": "Chicago",
+      "state": "IL",
+      "postal_code": "60601",
+      "created_at": "2024-01-17T12:00:00Z",
+      "updated_at": "2024-01-17T12:00:00Z"
+    }
+  },
+  {
+    "model": "sales.customer",
+    "pk": 4,
+    "fields": {
+      "name": "Emily Davis",
+      "email": "emily.davis@example.com",
+      "phone": "555-0104",
+      "address": "321 Elm Street",
+      "city": "Houston",
+      "state": "TX",
+      "postal_code": "77001",
+      "created_at": "2024-01-18T13:00:00Z",
+      "updated_at": "2024-01-18T13:00:00Z"
+    }
+  },
+  {
+    "model": "sales.customer",
+    "pk": 5,
+    "fields": {
+      "name": "Robert Wilson",
+      "email": "robert.wilson@example.com",
+      "phone": "555-0105",
+      "address": "654 Maple Drive",
+      "city": "Phoenix",
+      "state": "AZ",
+      "postal_code": "85001",
+      "created_at": "2024-01-19T14:00:00Z",
+      "updated_at": "2024-01-19T14:00:00Z"
+    }
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "model": "sales.product",
+    "pk": 1,
+    "fields": {
+      "name": "Laptop Pro",
+      "description": "High-performance laptop for professionals",
+      "sku": "LAPTOP-001",
+      "price": "1299.99",
+      "category": "electronics",
+      "created_at": "2024-01-01T08:00:00Z",
+      "updated_at": "2024-01-01T08:00:00Z"
+    }
+  },
+  {
+    "model": "sales.product",
+    "pk": 2,
+    "fields": {
+      "name": "Wireless Mouse",
+      "description": "Ergonomic wireless mouse with 2.4GHz connection",
+      "sku": "MOUSE-001",
+      "price": "29.99",
+      "category": "electronics",
+      "created_at": "2024-01-01T08:00:00Z",
+      "updated_at": "2024-01-01T08:00:00Z"
+    }
+  },
+  {
+    "model": "sales.product",
+    "pk": 3,
+    "fields": {
+      "name": "Mechanical Keyboard",
+      "description": "RGB mechanical keyboard with blue switches",
+      "sku": "KEYBOARD-001",
+      "price": "149.99",
+      "category": "electronics",
+      "created_at": "2024-01-01T08:00:00Z",
+      "updated_at": "2024-01-01T08:00:00Z"
+    }
+  },
+  {
+    "model": "sales.product",
+    "pk": 4,
+    "fields": {
+      "name": "USB-C Cable",
+      "description": "3 meter USB-C charging and data cable",
+      "sku": "CABLE-001",
+      "price": "12.99",
+      "category": "accessories",
+      "created_at": "2024-01-01T08:00:00Z",
+      "updated_at": "2024-01-01T08:00:00Z"
+    }
+  },
+  {
+    "model": "sales.product",
+    "pk": 5,
+    "fields": {
+      "name": "Monitor 4K",
+      "description": "27-inch 4K UHD monitor with HDR support",
+      "sku": "MONITOR-001",
+      "price": "499.99",
+      "category": "electronics",
+      "created_at": "2024-01-01T08:00:00Z",
+      "updated_at": "2024-01-01T08:00:00Z"
+    }
+  },
+  {
+    "model": "sales.product",
+    "pk": 6,
+    "fields": {
+      "name": "Webcam HD",
+      "description": "1080p HD webcam with auto-focus",
+      "sku": "WEBCAM-001",
+      "price": "79.99",
+      "category": "electronics",
+      "created_at": "2024-01-01T08:00:00Z",
+      "updated_at": "2024-01-01T08:00:00Z"
+    }
+  },
+  {
+    "model": "sales.product",
+    "pk": 7,
+    "fields": {
+      "name": "Laptop Stand",
+      "description": "Aluminum adjustable laptop stand",
+      "sku": "STAND-001",
+      "price": "39.99",
+      "category": "accessories",
+      "created_at": "2024-01-01T08:00:00Z",
+      "updated_at": "2024-01-01T08:00:00Z"
+    }
+  },
+  {
+    "model": "sales.product",
+    "pk": 8,
+    "fields": {
+      "name": "USB Hub",
+      "description": "7-port USB 3.0 hub with power adapter",
+      "sku": "HUB-001",
+      "price": "34.99",
+      "category": "accessories",
+      "created_at": "2024-01-01T08:00:00Z",
+      "updated_at": "2024-01-01T08:00:00Z"
+    }
+  }
+]
